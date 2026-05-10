@@ -99,6 +99,8 @@ body {
   gap: 25px;
 }
 
+
+
 .info {
   display: flex;
   align-items: flex-start;
@@ -131,6 +133,15 @@ body {
   color: #444;
   font-family: "Lato", sans-serif;
   font-weight: 400;
+}
+
+.info > .text{
+    border-bottom: 1px solid #e2e2e2
+}
+
+.info > .text>p{
+    color: black;
+    
 }
 
 .mainImage img {
