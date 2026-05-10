@@ -1,0 +1,331 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "helvetica neue";
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+/* #BF3D31 */
+/* #FEFEFE */
+
+.logo {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  font-size: 45px;
+  font-weight: 700;
+  color: #183930;
+  font-family: "Montserrat", sans-serif;
+}
+
+.search {
+  position: absolute;
+  left: 300px;
+  top: 35px;
+
+  width: 300px;
+  height: 45px;
+  border-radius: 40px;
+  background: #ededed;
+
+  display: flex;
+  align-items: center;
+  padding: 0 25px;
+  gap: 15px;
+}
+
+.search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 20px;
+}
+
+.nav {
+  position: absolute;
+  top: 40px;
+  right: 60px;
+  display: flex;
+  gap: 70px;
+}
+
+.nav > a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+}
+
+.leftContainer {
+  position: relative;
+  height: 100%;
+  width: 50%;
+  background-color: #fefefe;
+}
+
+.updown {
+  position: absolute;
+  left: 100px;
+  top: 50%;
+
+  transform: translateY(-50%) rotate(-180deg);
+
+  writing-mode: vertical-rl;
+
+  font-size: 72px;
+  font-style: italic;
+  color: #183930;
+  font-family: serif;
+}
+
+.data {
+  position: absolute;
+  top: 150px;
+  left: 300px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.info {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #bf3d31;
+  border-radius: 50%;
+  margin-top: 10px;
+}
+
+.text {
+  width: 220px;
+  padding-bottom: 12px;
+}
+
+.text h3 {
+  font-size: 20px;
+  margin-bottom: 5px;
+  color: #222;
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+}
+
+.text p {
+  font-size: 18px;
+  color: #444;
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+}
+
+.mainImage img {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: 350px;
+  height: 650px;
+
+  z-index: 10;
+  background-color: transparent;
+}
+
+.content {
+  position: absolute;
+  left: 30%;
+  top: 160px;
+  width: 50px;
+}
+
+.content > h3 {
+  font-size: 50px;
+  color: white;
+  line-height: 1;
+}
+
+.smallinsect > img {
+  position: absolute;
+  height: 200px;
+  width: 130px;
+  left: 30%;
+  top: 36%;
+}
+.smallinsect > p {
+  position: absolute;
+  height: 220px;
+  width: 130px;
+  left: 35%;
+  top: 58%;
+  font-size: 20px;
+  color: white;
+  line-height: 1;
+}
+
+.line-container {
+  width: 60px;
+  height: 160px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.vertical-line {
+  position: absolute;
+  left: 50%;
+  top: 44%;
+  width: 1px;
+  height: 95px;
+  background-color: #fff;
+}
+
+.detail {
+  width: 200px;
+  padding: 20px;
+  color: white;
+  position: absolute;
+
+  left: 50%;
+  top: 35%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.item i {
+  font-size: 22px;
+  margin-top: 3px;
+}
+
+.text h4 {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.text p {
+  font-size: 14px;
+  color: #f2f2f2;
+}
+
+.rate {
+  height: 100px;
+  width: 100px;
+  position: absolute;
+  left: 30%;
+  bottom: 20%;
+}
+
+.rate h2 {
+  color: white;
+  font-weight: 900;
+  font-size: 30px;
+}
+
+.bottom-section {
+  position: absolute;
+  left: 250px;
+  bottom: 5%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.toggle-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.toggle {
+  width: 38px;
+  height: 22px;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 30px;
+  position: relative;
+}
+
+.toggle::before {
+  content: "";
+
+  position: absolute;
+  top: 3px;
+  left: 3px;
+
+  width: 16px;
+  height: 16px;
+
+  background: white;
+  border-radius: 50%;
+}
+
+.toggle-row span {
+  color: white;
+  font-size: 15px;
+  font-family: "Poppins", sans-serif;
+}
+
+.collection-btn {
+  width: 260px;
+  height: 70px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: #e7d2a3;
+
+  color: #222;
+  font-size: 18px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.collection-btn:hover {
+  transform: translateY(-2px);
+}
+
+.rightContainer {
+  position: relative;
+  height: 100%;
+  width: 50%;
+  background-color: #bf3d31;
+}
+
+/* img{
+    height: 100%;
+    width: 100%;
+} */
